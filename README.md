@@ -106,9 +106,4 @@ Then open **http://localhost:5173** in your browser, click **Log In**, and eithe
 | `PATCH` | `/api/contacts/:id/favorite` | JWT | Toggle favorite flag |
 | `DELETE` | `/api/contacts/:id` | JWT | Delete contact |
 
-## 💡 Viva / Presentation Tip
-1. First show the **Landing Page** (highlight the modern glassmorphic UI and prominent **Log In** button).
-2. Click **Log In → Try Demo Account** so the dashboard instantly opens with 10 realistic contacts stored in MongoDB.
-3. Press `Ctrl + K` and search `"Sharma"` or `"TechSpark"` to demonstrate live MongoDB search.
-4. Create, favorite, edit, and delete a contact.
-5. Click **API Logs** in the top bar to show the evaluator every real-time REST API call, HTTP status code, latency, and JSON payload!
+
